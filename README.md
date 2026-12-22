@@ -13,6 +13,21 @@ HexaArm Mini is a six-axis desktop arm you can print and build yourself. It runs
 | Bus | CAN |
 | Version | 2.02, simpler to build than the first version of early 2026 |
 
+<p align="center">
+  <img src="docs/views.jpg" width="100%" alt="HexaArm Mini in three poses">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/shoulder.jpg" alt="The shoulder joint of the Mini"></td>
+    <td width="50%"><img src="docs/wrist.jpg" alt="The wrist of the Mini"></td>
+  </tr>
+  <tr>
+    <td valign="top">The motor housings have honeycomb vents.</td>
+    <td valign="top">The wrist holds the tool below the forearm.</td>
+  </tr>
+</table>
+
 ## Files
 
 | Folder | What is inside |
